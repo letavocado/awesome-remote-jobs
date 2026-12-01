@@ -247,3 +247,4 @@
 | [Remote Tech Jobs](https://github.com/landedjobs/remote-tech-jobs) | Free list of remote software, AI, data, product and design roles, with each role's country limits shown. Refreshed every 2 days. |
 | [ApplyRemote](https://applyremote.co/) | Remote job board with openings from companies hiring worldwide, browsable by category and country. Job search is free; CV builder and cover letters are paid extras. |
 | [Aworkado](https://aworkado.co/) | Remote-only jobs aggregated daily from company Greenhouse, Lever, Ashby and SmartRecruiters boards, filterable by job function and location. Free, no account. |
+| [RoleWeek](https://roleweek.com/remote/) | Remote developer and tech jobs open to the US or Canada, posted in the last 7 days, read daily from employers' own careers pages; Apply opens the employer's page. Free, no account. |
