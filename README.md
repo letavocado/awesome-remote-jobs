@@ -247,3 +247,4 @@
 | [Remote Tech Jobs](https://github.com/landedjobs/remote-tech-jobs) | Free list of remote software, AI, data, product and design roles, with each role's country limits shown. Refreshed every 2 days. |
 | [ApplyRemote](https://applyremote.co/) | Remote job board with openings from companies hiring worldwide, browsable by category and country. Job search is free; CV builder and cover letters are paid extras. |
 | [Aworkado](https://aworkado.co/) | Remote-only jobs aggregated daily from company Greenhouse, Lever, Ashby and SmartRecruiters boards, filterable by job function and location. Free, no account. |
+| [RoleFinder](https://jobsdato.com/jobs/remote) | Remote roles read from employers' own career pages, by role and country, updated every few hours. Browsing is free with no account; search needs a free account; an optional Pro plan is paid. |
