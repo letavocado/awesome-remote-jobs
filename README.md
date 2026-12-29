@@ -248,3 +248,4 @@
 | [ApplyRemote](https://applyremote.co/) | Remote job board with openings from companies hiring worldwide, browsable by category and country. Job search is free; CV builder and cover letters are paid extras. |
 | [Aworkado](https://aworkado.co/) | Remote-only jobs aggregated daily from company Greenhouse, Lever, Ashby and SmartRecruiters boards, filterable by job function and location. Free, no account. |
 | [RemoteJobs.lat](https://remotejobs.lat/) | Remote jobs for professionals in Latin America, browsable by country and skill, with a public salary report built from its listings. |
+| [FreshRemoteRoles](https://freshremoteroles.com/) | Fully remote tech and digital jobs straight from companies' own career pages, updated daily. No hybrid or onsite roles, and a separate page for jobs open worldwide. Free, no account. |
