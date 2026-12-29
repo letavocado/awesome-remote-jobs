@@ -258,3 +258,4 @@
 | [NodJobs](https://nodjobs.com/) | Free remote jobs for job seekers in the US, browsable by role. Every listing is rechecked around the clock and taken down once the company closes it. Most show the pay range, every Apply goes to the company's own page, and there is no signup. |
 | [JobsInCrypto](https://jobsincrypto.net/) | 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free. |
 | [Remote Roles](https://remoteroles.so/) | Remote-only jobs in every field (software, data, AI, product, marketing, sales, finance, HR), with pay shown up front. Free, no account. |
+| [RoleWeek](https://roleweek.com/remote/) | Remote developer and tech jobs open to the US or Canada, posted in the last 7 days, read daily from employers' own careers pages; Apply opens the employer's page. Free, no account. |
