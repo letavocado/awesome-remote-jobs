@@ -201,6 +201,7 @@
 | [AI Gig Scout](https://aigigscout.com) | Free directory of remote AI training, evaluation, data and expert gigs from Micro1, Mercor, SME Careers, Sovrano AI, Ethos AI, AfterQuery and more. Filter by platform, pay and eligibility, then apply on the original platform. No account needed. |
 | [CookLLM AI job board](https://cookllm.com/en/jobs/board) | Free board of 20,000+ open AI roles at 1,300+ AI companies, read from their career pages every 6 hours, with remote and visa sponsorship filters. No sign-up. |
 | [Get Paid To Train AI](https://getpaidtotrain.ai) | Job board for AI training and data annotation roles, including remote work, with listed pay. |
+| [AI Training Pay](https://www.aitrainingpay.com) | Remote AI training jobs (RLHF, model evaluation, data annotation, expert review) from 16 platforms with the pay each listing states, updated daily. Platform profiles cover who runs each one, how and when it pays and its lawsuits; free, no account. |
 
 ## Design
 
