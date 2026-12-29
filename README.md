@@ -254,3 +254,4 @@
 | [RemoteJobs.lat](https://remotejobs.lat/) | Remote jobs for professionals in Latin America, browsable by country and skill, with a public salary report built from its listings. |
 | [FreshRemoteRoles](https://freshremoteroles.com/) | Fully remote tech and digital jobs straight from companies' own career pages, updated daily. No hybrid or onsite roles, and a separate page for jobs open worldwide. Free, no account. |
 | [wirklich remote](https://wirklichremote.at/) | Remote and hybrid jobs in Austria, in German, each with its salary figure and where the figure comes from (employer, collective agreement or Statistik Austria comparison value). Free, no account. |
+| [NodJobs](https://nodjobs.com/) | Free remote jobs for job seekers in the US, browsable by role. Every listing is rechecked around the clock and taken down once the company closes it. Most show the pay range, every Apply goes to the company's own page, and there is no signup. |
