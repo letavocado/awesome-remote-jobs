@@ -257,3 +257,4 @@
 | [wirklich remote](https://wirklichremote.at/) | Remote and hybrid jobs in Austria, in German, each with its salary figure and where the figure comes from (employer, collective agreement or Statistik Austria comparison value). Free, no account. |
 | [NodJobs](https://nodjobs.com/) | Free remote jobs for job seekers in the US, browsable by role. Every listing is rechecked around the clock and taken down once the company closes it. Most show the pay range, every Apply goes to the company's own page, and there is no signup. |
 | [JobsInCrypto](https://jobsincrypto.net/) | 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free. |
+| [Remote Roles](https://remoteroles.so/) | Remote-only jobs in every field (software, data, AI, product, marketing, sales, finance, HR), with pay shown up front. Free, no account. |
