@@ -264,3 +264,4 @@
 | [Human Input](https://humaninput.work/) | Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Free, no account. |
 | [Green Jobs HQ](https://greenjobshq.com/) | Live climate, clean-energy and sustainability jobs worldwide, filterable by remote status, sector, country and salary. Free, no account. |
 | [JobList.io](https://joblist.io/) | Network of 12 niche job boards with dedicated remote-job feeds and quarterly salary reports. |
+| [Remote jobs with the salary listed](https://github.com/pingvinatko1-cmd/remote-jobs-with-salary) | Free list of fully remote jobs that state their pay, by field and country, with links to the companies' own hiring pages. No account. |
