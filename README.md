@@ -262,3 +262,4 @@
 | [FreshJobList](https://freshjoblist.com/) | Free job board with remote, hybrid and on-site jobs pulled daily from company career pages. No account needed, and a free MCP server lets Claude and ChatGPT search the jobs. |
 | [Jobs of the Day](https://getjotd.com) | Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts. |
 | [Human Input](https://humaninput.work/) | Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Free, no account. |
+| [Green Jobs HQ](https://greenjobshq.com/) | Live climate, clean-energy and sustainability jobs worldwide, filterable by remote status, sector, country and salary. Free, no account. |
