@@ -199,6 +199,7 @@
 | [AI Trainer Jobs](https://aitrainer.jobs/) | Remote AI training jobs (data annotation, RLHF, prompt and model evaluation) aggregated from 60+ platforms, updated hourly. |
 | [Level](https://jobsbylevel.com/remote-ai-jobs) | Remote tech jobs read from company ATS career pages, each rated 0 to 4 for how much AI the work involves. Filters for roles that build or work on AI, with posted salaries. |
 | [AI Gig Scout](https://aigigscout.com) | Free directory of remote AI training, evaluation, data and expert gigs from Micro1, Mercor, SME Careers, Sovrano AI, Ethos AI, AfterQuery and more. Filter by platform, pay and eligibility, then apply on the original platform. No account needed. |
+| [CookLLM AI job board](https://cookllm.com/en/jobs/board) | Free board of 20,000+ open AI roles at 1,300+ AI companies, read from their career pages every 6 hours, with remote and visa sponsorship filters. No sign-up. |
 | [Get Paid To Train AI](https://getpaidtotrain.ai) | Job board for AI training and data annotation roles, including remote work, with listed pay. |
 
 ## Design
@@ -248,3 +249,5 @@
 | [Remote Tech Jobs](https://github.com/landedjobs/remote-tech-jobs) | Free list of remote software, AI, data, product and design roles, with each role's country limits shown. Refreshed every 2 days. |
 | [ApplyRemote](https://applyremote.co/) | Remote job board with openings from companies hiring worldwide, browsable by category and country. Job search is free; CV builder and cover letters are paid extras. |
 | [Aworkado](https://aworkado.co/) | Remote-only jobs aggregated daily from company Greenhouse, Lever, Ashby and SmartRecruiters boards, filterable by job function and location. Free, no account. |
+| [RemoteJobs.lat](https://remotejobs.lat/) | Remote jobs for professionals in Latin America, browsable by country and skill, with a public salary report built from its listings. |
+| [FreshRemoteRoles](https://freshremoteroles.com/) | Fully remote tech and digital jobs straight from companies' own career pages, updated daily. No hybrid or onsite roles, and a separate page for jobs open worldwide. Free, no account. |
