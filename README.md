@@ -202,6 +202,7 @@
 | [CookLLM AI job board](https://cookllm.com/en/jobs/board) | Free board of 20,000+ open AI roles at 1,300+ AI companies, read from their career pages every 6 hours, with remote and visa sponsorship filters. No sign-up. |
 | [Get Paid To Train AI](https://getpaidtotrain.ai) | Job board for AI training and data annotation roles, including remote work, with listed pay. |
 | [AI Training Pay](https://www.aitrainingpay.com) | Remote AI training jobs (RLHF, model evaluation, data annotation, expert review) from 16 platforms with the pay each listing states, updated daily. Platform profiles cover who runs each one, how and when it pays and its lawsuits; free, no account. |
+| [AI Global Work](https://aiglobalwork.com) | Free aggregator of paid AI training roles (tutor, rater, evaluator, expert review) read from each platform's own public job board, with each listing's stated pay and the countries it names. Rechecked daily. Some apply links are referral links. |
 
 ## Design
 
