@@ -203,6 +203,7 @@
 | [Get Paid To Train AI](https://getpaidtotrain.ai) | Job board for AI training and data annotation roles, including remote work, with listed pay. |
 | [AI Training Pay](https://www.aitrainingpay.com) | Remote AI training jobs (RLHF, model evaluation, data annotation, expert review) from 16 platforms with the pay each listing states, updated daily. Platform profiles cover who runs each one, how and when it pays and its lawsuits; free, no account. |
 | [AI Global Work](https://aiglobalwork.com) | Free aggregator of paid AI training roles (tutor, rater, evaluator, expert review) read from each platform's own public job board, with each listing's stated pay and the countries it names. Rechecked daily. Some apply links are referral links. |
+| [Trainwage](https://trainwage.com/?utm_source=github-awesome-remote-jobs) | Trainwage (trainwage.com): free directory of paid AI training and robot training gigs, checked by hand, showing published pay, eligible countries, payout methods and red flags. Free to use without an account. |
 
 ## Design
 
