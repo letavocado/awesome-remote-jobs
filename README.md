@@ -266,3 +266,4 @@
 | [JobList.io](https://joblist.io/) | Network of 12 niche job boards with dedicated remote-job feeds and quarterly salary reports. |
 | [Remote jobs with the salary listed](https://github.com/pingvinatko1-cmd/remote-jobs-with-salary) | Free list of fully remote jobs that state their pay, by field and country, with links to the companies' own hiring pages. No account. |
 | [Sottava](https://sottava.com/) | Tech jobs read hourly from about 2,450 companies' own hiring systems, with a remote list and the date each job was really posted. Browsing is free without an account; applying needs a free account with a CV. |
+| [Remoet](https://www.remoet.dev/) | Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters. Free to browse, no account. |
